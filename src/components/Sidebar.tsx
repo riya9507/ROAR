@@ -29,7 +29,7 @@ export default function Sidebar({
       <div className="px-5 py-5 border-b border-border stripe-field">
         <div className="text-[10px] tracking-[0.18em] uppercase text-inkFaint">Pench Tiger Reserve</div>
         <div className="mt-1 text-xl font-semibold tracking-tight">R.O.A.R</div>
-        <div className="text-[11px] text-inkMuted mt-0.5">Reserve Observation & Analysis Registry</div>
+        <div className="text-[11px] text-inkMuted mt-0.5">Robust Offline Analytics &<br/> Re-identification</div>
       </div>
 
       <nav className="flex-1 py-3">
